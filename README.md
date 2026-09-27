@@ -78,15 +78,6 @@ class AllenTasu extends Developer {
 
 ---
 
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tasu22&bg_color=0d1117&color=3d9970&line=a8e6cf&point=ffffff&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
 
 ## 💡 Dev Philosophy
 
