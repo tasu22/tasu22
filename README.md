@@ -6,9 +6,9 @@
 
 I build clear, useful digital products with thoughtful interfaces and dependable code.
 
-[![GitHub](https://img.shields.io/badge/GitHub-tasu22-181717?style=flat-square&logo=github)](https://github.com/tasu22)
-[![Instagram](https://img.shields.io/badge/Instagram-alt__28-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/alt__28)
-[![TikTok](https://img.shields.io/badge/TikTok-_.allens-000000?style=flat-square&logo=tiktok&logoColor=white)](https://tiktok.com/@_.allens)
+[![GitHub](https://img.shields.io/badge/GitHub-tasu22?style=flat-square&logo=github&logoColor=white&labelColor=181717&color=181717)](https://github.com/tasu22)
+[![Instagram](https://img.shields.io/badge/Instagram-alt__28?style=flat-square&logo=instagram&logoColor=white&labelColor=E4405F&color=E4405F)](https://instagram.com/alt__28)
+[![TikTok](https://img.shields.io/badge/TikTok-_.allens?style=flat-square&logo=tiktok&logoColor=white&labelColor=000000&color=000000)](https://tiktok.com/@_.allens)
 
 </div>
 
@@ -25,34 +25,7 @@ I'm a developer focused on cross-platform mobile experiences and modern web prod
 
 <div align="center">
 
-### Mobile & Web
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-
-### Programming & Data
-
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-### Backend, Design & Tools
-
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<img src="https://skillicons.dev/icons?i=flutter,dart,swift,js,ts,html,css,c,cpp,java,py,r,mysql,postgres,sqlite,firebase,supabase,figma,git,github&perline=10&theme=dark" alt="Technology stack" />
 
 </div>
 
@@ -79,8 +52,8 @@ I'm always interested in thoughtful products, creative collaboration, and challe
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/tasu22)
-[![Instagram](https://img.shields.io/badge/Instagram-alt__28-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/alt__28)
-[![TikTok](https://img.shields.io/badge/TikTok-_.allens-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@_.allens)
+[![GitHub](https://img.shields.io/badge/GitHub-tasu22?style=flat-square&logo=github&logoColor=white&labelColor=181717&color=181717)](https://github.com/tasu22)
+[![Instagram](https://img.shields.io/badge/Instagram-alt__28?style=flat-square&logo=instagram&logoColor=white&labelColor=E4405F&color=E4405F)](https://instagram.com/alt__28)
+[![TikTok](https://img.shields.io/badge/TikTok-_.allens?style=flat-square&logo=tiktok&logoColor=white&labelColor=000000&color=000000)](https://tiktok.com/@_.allens)
 
 </div>
