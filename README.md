@@ -6,9 +6,11 @@
 
 I build clear, useful digital products with thoughtful interfaces and dependable code.
 
-[![GitHub](https://img.shields.io/badge/GitHub-tasu22?style=flat-square&logo=github&logoColor=white&labelColor=181717&color=181717)](https://github.com/tasu22)
-[![Instagram](https://img.shields.io/badge/Instagram-alt__28?style=flat-square&logo=instagram&logoColor=white&labelColor=E4405F&color=E4405F)](https://instagram.com/alt__28)
-[![TikTok](https://img.shields.io/badge/TikTok-_.allens?style=flat-square&logo=tiktok&logoColor=white&labelColor=000000&color=000000)](https://tiktok.com/@_.allens)
+<a href="https://github.com/tasu22"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" alt="GitHub" /></a>
+<a href="https://instagram.com/alt__28"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" width="48" alt="Instagram" /></a>
+<a href="https://tiktok.com/@_.allens"><img src="https://skillicons.dev/icons?i=tiktok&theme=dark" width="48" alt="TikTok" /></a>
+
+GitHub · Instagram @alt__28 · TikTok @_.allens
 
 </div>
 
@@ -52,8 +54,10 @@ I'm always interested in thoughtful products, creative collaboration, and challe
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-tasu22?style=flat-square&logo=github&logoColor=white&labelColor=181717&color=181717)](https://github.com/tasu22)
-[![Instagram](https://img.shields.io/badge/Instagram-alt__28?style=flat-square&logo=instagram&logoColor=white&labelColor=E4405F&color=E4405F)](https://instagram.com/alt__28)
-[![TikTok](https://img.shields.io/badge/TikTok-_.allens?style=flat-square&logo=tiktok&logoColor=white&labelColor=000000&color=000000)](https://tiktok.com/@_.allens)
+<a href="https://github.com/tasu22"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" alt="GitHub" /></a>
+<a href="https://instagram.com/alt__28"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" width="48" alt="Instagram" /></a>
+<a href="https://tiktok.com/@_.allens"><img src="https://skillicons.dev/icons?i=tiktok&theme=dark" width="48" alt="TikTok" /></a>
+
+GitHub · Instagram @alt__28 · TikTok @_.allens
 
 </div>
