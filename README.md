@@ -8,7 +8,7 @@ I build clear, useful digital products with thoughtful interfaces and dependable
 
 [![GitHub](https://img.shields.io/badge/GitHub-tasu22-181717?style=flat-square&logo=github)](https://github.com/tasu22)
 [![Instagram](https://img.shields.io/badge/Instagram-alt__28-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/alt__28)
-[![TikTok](https://img.shields.io/badge/TikTok-allens_-000000?style=flat-square&logo=tiktok&logoColor=white)](https://tiktok.com/@allens_)
+[![TikTok](https://img.shields.io/badge/TikTok-_.allens-000000?style=flat-square&logo=tiktok&logoColor=white)](https://tiktok.com/@_.allens)
 
 </div>
 
@@ -81,6 +81,6 @@ I'm always interested in thoughtful products, creative collaboration, and challe
 
 [![GitHub](https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/tasu22)
 [![Instagram](https://img.shields.io/badge/Instagram-alt__28-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/alt__28)
-[![TikTok](https://img.shields.io/badge/TikTok-allens_-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@allens_)
+[![TikTok](https://img.shields.io/badge/TikTok-_.allens-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@_.allens)
 
 </div>
